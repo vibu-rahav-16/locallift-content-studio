@@ -394,6 +394,138 @@ h2 {
   letter-spacing: -0.04em;
 }
 
+.poster-builder {
+  padding-top: 40px;
+}
+
+.builder-heading {
+  max-width: 650px;
+  margin-bottom: 38px;
+}
+
+.builder-intro,
+.ai-note {
+  max-width: 590px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ai-note {
+  padding: 13px 15px;
+  border-left: 3px solid #a9bd73;
+  background: #edf0e4;
+  font-size: 11px;
+}
+
+.builder-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(300px, 1.1fr);
+  align-items: start;
+  gap: 48px;
+}
+
+.brief-form {
+  display: grid;
+  gap: 9px;
+}
+
+.brief-form label {
+  margin-top: 7px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.brief-form input,
+.brief-form textarea,
+.brief-form select {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #d9ddd2;
+  border-radius: 5px;
+  background: #fffefa;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+}
+
+.brief-form textarea {
+  resize: vertical;
+}
+
+.brief-form input:focus,
+.brief-form textarea:focus,
+.brief-form select:focus {
+  border-color: var(--green);
+  outline: 2px solid #2f664f30;
+}
+
+.generate-button {
+  justify-self: start;
+  margin-top: 12px;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.form-footnote,
+.poster-caption {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.poster-result {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+}
+
+.poster-preview {
+  display: grid;
+  width: min(100%, 390px);
+  aspect-ratio: 4 / 5;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #eeeee7;
+}
+
+.poster-preview canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.poster-placeholder {
+  color: #78827b;
+  text-align: center;
+}
+
+.poster-placeholder span {
+  color: var(--green);
+  font-size: 34px;
+}
+
+.poster-placeholder p {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.download-button {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.poster-caption {
+  text-align: center;
+}
+
 .closing {
   padding: 80px 24px;
   background: #e9eddf;
@@ -476,6 +608,15 @@ h2 {
   .steps {
     grid-template-columns: 1fr;
     gap: 24px;
+  }
+
+  .builder-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .poster-preview {
+    width: min(100%, 360px);
   }
 
   .site-footer {
